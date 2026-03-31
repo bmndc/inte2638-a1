@@ -1,0 +1,144 @@
+/* css/style.css */
+
+/* ── Reset and base ─────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* ── Card container ─────────────────────────────────────────────────────────── */
+.card {
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    padding: 28px 32px 32px;
+    width: 100%;
+    max-width: 380px;
+}
+
+.card h1 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 22px;
+}
+
+/* ── Form groups ────────────────────────────────────────────────────────────── */
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #333;
+    transition: border-color 0.2s;
+    background: #fff;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #4285f4;
+    box-shadow: 0 0 0 2px rgba(66, 133, 244, 0.15);
+}
+
+.hint {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #666;
+}
+
+/* ── reCAPTCHA widget ────────────────────────────────────────────────────────── */
+/*
+ * The .g-recaptcha div is replaced at runtime by an <iframe> injected by
+ * Google's api.js. The wrapper simply provides vertical spacing.
+ */
+.recaptcha-wrapper {
+    margin-top: 6px;
+    margin-bottom: 18px;
+}
+
+/* ── Buttons ────────────────────────────────────────────────────────────────── */
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn-primary {
+    background-color: #3a6fc4;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #2f5ca8;
+}
+
+.btn-secondary {
+    background-color: #e8eaed;
+    color: #444;
+}
+
+.btn-secondary:hover {
+    background-color: #d8dadd;
+}
+
+/* ── Alert messages ──────────────────────────────────────────────────────────── */
+.alert {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.alert p + p {
+    margin-top: 4px;
+}
+
+.alert-error {
+    background-color: #fce8e6;
+    border: 1px solid #f28b82;
+    color: #c5221f;
+}
+
+.alert-success {
+    background-color: #e6f4ea;
+    border: 1px solid #81c995;
+    color: #137333;
+}
